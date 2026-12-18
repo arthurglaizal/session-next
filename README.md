@@ -8,7 +8,7 @@
 
 A portable command for Claude Code, Codex, other AI coding assistants, and regular AI chats.
 
-Use it during or at the end of a work session to know what is left and what to do next.
+Use it during or at the end of a work session to know, in a concise way, what is left and what to do next.
 
 ## How to use
 
