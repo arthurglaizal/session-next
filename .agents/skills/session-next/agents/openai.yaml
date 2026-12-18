@@ -1,0 +1,6 @@
+interface:
+  display_name: "Session Next"
+  short_description: "Say what is left, where things stand, and the one next move."
+  default_prompt: "Use $session-next to tell me what is left and what to do now."
+policy:
+  allow_implicit_invocation: false
